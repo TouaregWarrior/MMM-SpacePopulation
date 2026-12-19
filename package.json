@@ -1,0 +1,18 @@
+{
+  "name": "mmm-spacepopulation",
+  "version": "1.0.0",
+  "description": "Show how many people are in space on MagicMirror², with station totals and a rotating crew list showing flags, agencies, spacecraft and days since launch.",
+  "author": "TouaregWarrior",
+  "keywords": [
+	"space", 
+	"astronauts", 
+	"iss", 
+	"spacecraft"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TouaregWarrior/MMM-SpacePopulation.git"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}
