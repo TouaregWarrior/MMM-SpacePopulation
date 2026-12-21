@@ -1,10 +1,12 @@
 # MMM-SpacePopulation
 
-A [MagicMirror²](https://magicmirror.builders/) module by TouaregWarrior showing the number of people currently in space, with a breakdown by space station and a rotating crew list showing country flags, space agencies, spacecraft and days since launch. Fully configurable with automatic updates and no API key required.
+A [MagicMirror²](https://magicmirror.builders/) module by TouaregWarrior showing who is in space and how long each person has been away.
 
 ## Example
 
-![Screengrab](MMM-SpacePopulation.png)
+![Space population](MMM-SpacePopulation.png)
+
+First page of a sample roster at 450px. The time shows the last successful local fetch.
 
 ## Features
 
@@ -46,12 +48,12 @@ Restart MagicMirror². If your PM2 process is named MagicMirror, run `pm2 restar
 Minimal example for config/config.js
 
 ```js
-{
-  { 
-    module: "MMM-SpacePopulation", 
-    position: "top_right" 
-  },
-]
+
+{ 
+  module: "MMM-SpacePopulation",
+  position: "top_right" 
+},
+
 ```
 
 Full entry for an existing modules array

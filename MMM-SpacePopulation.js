@@ -56,7 +56,7 @@ Module.register("MMM-SpacePopulation", {
     for (const person of people) {
       const craft = (person.spacecraft || "").trim().toLowerCase();
       let label = person.station || (person.iss === true ? "ISS" : mappings.get(craft));
-      if (!label) label = /^shenzhou(?:[ \-]|[0-9]|$)/.test(craft) ? "Tiangong" : "Other";
+      if (!label) label = /^shenzhou(?:[ -]|[0-9]|$)/.test(craft) ? "Tiangong" : "Other";
       if (/^(iss|international space station)$/i.test(label)) label = "ISS";
       if (/^(tiangong|tiangong space station|chinese space station)$/i.test(label)) label = "Tiangong";
       counts.set(label, (counts.get(label) || 0) + 1);
