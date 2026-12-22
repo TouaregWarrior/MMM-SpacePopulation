@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MMM-SpacePopulation",
+  "description": "Settings for the config object of MMM-SpacePopulation.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "type": "string",
+      "default": "Space population",
+      "description": "Heading displayed above the crew list."
+    },
+    "width": {
+      "oneOf": [
+        { "type": "string", "pattern": "\\S" },
+        { "type": "number", "minimum": 0 }
+      ],
+      "default": "450px",
+      "description": "Module width as a CSS value or a number of pixels.",
+      "examples": ["400px", "100%", 450]
+    },
+    "showUpdateTime": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show the last successful fetch time in brackets after the title."
+    },
+    "showFlags": {
+      "type": "boolean",
+      "default": true,
+      "description": "Display country flags beside crew names when available."
+    },
+    "updateInterval": {
+      "type": "integer",
+      "minimum": 300000,
+      "maximum": 2147483647,
+      "default": 3600000,
+      "description": "Milliseconds between successful roster refreshes. Minimum 5 minutes."
+    },
+    "rotationInterval": {
+      "type": "integer",
+      "minimum": 3000,
+      "maximum": 2147483647,
+      "default": 15000,
+      "description": "Milliseconds per crew page. Minimum 3 seconds."
+    },
+    "rowsPerPage": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 5,
+      "description": "Number of crew members displayed on each page."
+    },
+    "stationMappings": {
+      "type": "object",
+      "default": {},
+      "description": "Map exact spacecraft names to station labels, ignoring case. Feed station names and the ISS flag take priority.",
+      "propertyNames": { "pattern": "\\S" },
+      "additionalProperties": { "type": "string", "pattern": "\\S" },
+      "examples": [{ "Example Flight 1": "Haven-1" }]
+    }
+  }
+}
